@@ -92,9 +92,11 @@ Volga Arthur/
    (a sessão recebe 403 para enviar etiquetas e criar Releases) — entregar os comandos prontos.
 8. Conferir em 1.366 px e 390 px (os testes já verificam rolagem lateral).
 
-## Fluxo Git (repositório privado OsvaldoSantana/dimensionamento-de-histograma)
+## Fluxo Git (OsvaldoSantana/dimensionamento-de-histograma)
 
-- O Git é só para o Osvaldo e para as sessões de IA. O Arthur não usa Git: ele recebe o `index.html`
+- A manutenção por Git é conduzida pelo Osvaldo e pelas sessões de IA. O repositório está público na
+  auditoria de 30/11/2026; a declaração de uso interno e direitos reservados continua no README.
+  A decisão sobre manter essa visibilidade cabe ao responsável. O Arthur não usa Git: recebe o `index.html`
   (anexo da Release ou da pasta `versoes`) e publica como sempre.
 - `main` = sempre a última versão publicável, com testes passando. Não commitar direto em `main`.
 - Cada rodada num ramo `versao/X.Y.Z` (ou `correcao/...`). Commits pequenos, mensagem em português com

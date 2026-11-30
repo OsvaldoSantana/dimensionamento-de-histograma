@@ -1,0 +1,28 @@
+name: Relatar um erro
+description: Descreva um comportamento reproduzível no Histograma.
+title: "[Erro] "
+body:
+  - type: markdown
+    attributes:
+      value: "Use dados sintéticos. Não inclua credenciais, informações de clientes ou mídias pessoais."
+  - type: input
+    id: versao
+    attributes:
+      label: Versão ou commit e ambiente
+      description: Informe arquivo/versão, navegador ou comando utilizado.
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: Passos para reproduzir
+      description: Use um exemplo mínimo e sintético.
+    validations:
+      required: true
+  - type: textarea
+    id: resultado
+    attributes:
+      label: Resultado esperado e observado
+      description: Explique a diferença e a evidência disponível.
+    validations:
+      required: true

@@ -1,8 +1,11 @@
 # Projeto — Dimensionamento de Histograma
 
-Esta pasta é a fonte de trabalho do app. As versões prontas para publicar ficam em `..\versoes`.
+Este repositório é a fonte de trabalho do app. No ambiente local original, as versões
+prontas ficavam em `..\versoes`; essa pasta irmã não acompanha um clone. Consulte as
+[Releases](https://github.com/OsvaldoSantana/dimensionamento-de-histograma/releases) e o
+[README](README.md) para localizar entregas publicadas.
 
-- `index.html` — a última versão (hoje 1.9.0). É o app inteiro, num arquivo só.
+- `index.html` — a versão de trabalho (1.13.1 na auditoria de 30/11/2026; conferir `APP_VERSION`). É o app inteiro, num arquivo só.
 - `CLAUDE.md` — regras do projeto e mapa do arquivo, escrito para quem for mexer (pessoa ou IA).
 - `testes\` — testes automáticos e valores de referência.
 - `ferramentas\geradores\` — scripts antigos que geraram as versões 1.5.0 a 1.9.0. Ficam só como
@@ -29,7 +32,7 @@ py -m pip install -r testes\requisitos.txt
 py -m playwright install chromium
 ```
 
-Depois, a cada versão, dentro da pasta `projeto`:
+Depois, a cada versão, na raiz deste repositório:
 
 ```
 py testes\rodar.py index.html

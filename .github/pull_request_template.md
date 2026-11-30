@@ -1,3 +1,12 @@
+## Tipo de mudança
+
+- [ ] Aplicativo: comportamento, interface ou dados
+- [ ] Somente documentação
+
+<!-- Em documentação apenas, explique o alcance e verifique links/coerência. Marque como
+     não aplicáveis os itens de versão, números e Release; não altere referências para
+     satisfazer o checklist. As regras abaixo continuam valendo para versões do app. -->
+
 ## Versão
 
 <!-- X.Y.Z desta rodada e o documento para o coordenador (link) -->
