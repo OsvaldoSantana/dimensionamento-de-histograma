@@ -1,0 +1,23 @@
+name: Propor uma melhoria
+description: Explique um problema e um resultado desejado, antes da implementação.
+title: "[Proposta] "
+body:
+  - type: textarea
+    id: problema
+    attributes:
+      label: Problema e público afetado
+      description: Qual tarefa é difícil hoje? Use exemplos sem dados privados.
+    validations:
+      required: true
+  - type: textarea
+    id: resultado
+    attributes:
+      label: Resultado desejado e critério de aceite
+      description: Como verificar que a proposta resolveu o problema?
+    validations:
+      required: true
+  - type: textarea
+    id: evidencias
+    attributes:
+      label: Evidências, alternativas e dependências
+      description: A proposta será avaliada; abrir a issue não a inclui automaticamente no roadmap.
